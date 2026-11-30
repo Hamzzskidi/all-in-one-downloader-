@@ -1,9 +1,0 @@
-{
-  "name": "allinone-vercel",
-  "version": "1.0.0",
-  "dependencies": {
-    "@vercel/kv": "^1.0.1",
-    "bcryptjs": "^2.4.3",
-    "jsonwebtoken": "^9.0.2"
-  }
-}
